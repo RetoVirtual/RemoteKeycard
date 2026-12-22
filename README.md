@@ -17,11 +17,9 @@ How to install
 
 Config
 
-yaml
 remote_keycard:
   is_enabled: true
   debug: false
-Använd koden med försiktighet.
 
 Bugs / Suggestions
 
