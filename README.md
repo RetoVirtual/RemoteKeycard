@@ -18,8 +18,12 @@ How to install
 Config
 
 remote_keycard:
+
   is_enabled: true
+  
   debug: false
+
+  sendstats: true
 
 Bugs / Suggestions
 
